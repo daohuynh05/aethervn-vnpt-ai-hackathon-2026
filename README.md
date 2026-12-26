@@ -9,6 +9,8 @@ Repository này chứa **trọn bộ mã nguồn sinh tài liệu tự động (
 1. **Phương án A – `VivaVerify AI` (Đăng ký Đề bài 03 – Giáo dục):** Hệ thống Xác thực Năng lực Thật & Chẩn đoán Ngộ nhận Tư duy qua Vấn đáp Socratic Tiếng Việt 5 phút trên hạ tầng Sovereign AI.
 2. **Phương án B – `SkillForge AI` (Đăng ký Đề bài 01 – BFSI):** Nền tảng Huấn luyện Đóng vai Thực chiến & Chốt chặn Rủi ro Tuân thủ Tuyến đầu BFSI theo Thời gian thực từ Tín hiệu Mạng xã hội (`vnSocial`) và Cuộc gọi Thực tế.
 
+3. **Phương án C – `Hồ sơ Tín dụng Sống` (Đề bài 01 – BFSI):** AI đối chiếu chứng từ, hoạt động thực tế và lời khai của cửa hàng nhỏ để lập hồ sơ vay có dẫn chứng. Xem [Phuong_An_C_Ho_So_Tin_Dung_Song](./Phuong_An_C_Ho_So_Tin_Dung_Song/); tạo lại bằng `python generators/build_option_c.py`.
+
 ---
 
 ## 1. Dành cho Đồng đội & AI Coding Agent Khi Vừa `git clone` Về
