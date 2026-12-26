@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Automated QA & Rubric Audit Script.
-Run `python generators/verify_outputs.py` after any edit to confirm all 8 DOCX/PPTX files
+Run `python generators/verify_outputs.py` after any edit to confirm all 12 DOCX/PPTX files
 contain all 18 competition rubric sections, zero raw Markdown tokens, and valid slide counts.
 """
 import glob
@@ -26,10 +26,10 @@ def main():
     docx_files = sorted(glob.glob(os.path.join(BASE_DIR, "Phuong_An_*", "*.docx")))
     pptx_files = sorted(glob.glob(os.path.join(BASE_DIR, "Phuong_An_*", "*.pptx")))
 
-    if len(docx_files) != 4:
-        errors.append(f"Expected 4 DOCX files, found {len(docx_files)}")
-    if len(pptx_files) != 4:
-        errors.append(f"Expected 4 PPTX files, found {len(pptx_files)}")
+    if len(docx_files) != 6:
+        errors.append(f"Expected 6 DOCX files, found {len(docx_files)}")
+    if len(pptx_files) != 6:
+        errors.append(f"Expected 6 PPTX files, found {len(pptx_files)}")
 
     for p in docx_files:
         name = os.path.basename(p)
