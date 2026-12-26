@@ -15,13 +15,13 @@
 | **2.2** | Tiềm năng ứng dụng & ước tính **TAM – SAM – SOM** | 5 | Chương 2 – Mục 2.2 + Hình 2.1 | Slide 5 (kèm biểu đồ) |
 | **2.3** | Tác động kinh tế & chỉ số ROI doanh nghiệp BFSI | 5 | Chương 2 – Mục 2.3 (Bảng KPI ROI) | Slide 2, 5 |
 | **3.1** | Phân tích bối cảnh cạnh tranh (Hyperbound, Yoodli, EasyMED, QA) | 5 | Chương 3 – Mục 3.1 (Bảng 4 nhóm đối thủ) | Slide 6 |
-| **3.2** | Tính khác biệt **≥ 30% tính năng cốt lõi** (Đạt **57,1%**) | 5 | Chương 3 – Mục 3.2 + Hình 3.1 | Slide 7 (kèm biểu đồ) |
+| **3.2** | Tính khác biệt **≥ 30% tính năng cốt lõi** (khoảng **43%**, 3/7 mô-đun) | 5 | Chương 3 – Mục 3.2 + Hình 3.1 | Slide 7 (kèm biểu đồ) |
 | **3.3** | Mô hình kinh doanh B2B SaaS/VPC & bán chéo cùng VNPT | 5 | Chương 3 – Mục 3.3 | Slide 8 |
 | **4.1** | Cơ sở ứng dụng AI (vì sao LMS kịch bản tĩnh thất bại) | 5 | Chương 4 – Mục 4.1 | Slide 9 |
 | **4.2** | Phương pháp AI & vòng lặp **6 nền tảng VNPT AI** | **15** | Chương 4 – Mục 4.2 (Bảng 6 API chi tiết) | Slide 9 |
 | **4.3** | Đo lường chất lượng AI (Kill-Switch Recall ≥97%, QWK, Latency) | 5 | Chương 4 – Mục 4.3 | Slide 10 |
 | **5.1** | Luồng nghiệp vụ xuyên suốt trong 1 ca trực | 5 | Chương 5 – Mục 5.1 | Slide 11 |
-| **5.2** | Kiến trúc hệ thống trên **VNPT Cloud** (PCI DSS / ISO 27001) | 5 | Chương 5 – Mục 5.2 + Hình 5.1 | Slide 11 (kèm sơ đồ) |
+| **5.2** | Kiến trúc hệ thống trên **VNPT Cloud** (dự kiến) | 5 | Chương 5 – Mục 5.2 + Hình 5.1 | Slide 11 (kèm sơ đồ) |
 | **5.3** | Xác định phạm vi **MVP 4 ngày** (29/12/2026 – 02/01/2027) | 5 | Chương 5 – Mục 5.3 (Bảng Sprint 2 người) | Slide 12 |
 | **6.1** | Tính khả thi về dữ liệu sạch (SOP/Luật công khai + Ca giả lập) | 5 | Chương 6 – Mục 6.1 | Slide 13 |
 | **6.2** | Quản trị rủi ro, Edge PII Redaction theo **Nghị định 13/2023** | 5 | Chương 6 – Mục 6.2 (Bảng 4 nhóm rủi ro) | Slide 13 |
