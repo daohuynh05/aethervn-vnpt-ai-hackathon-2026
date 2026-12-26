@@ -117,8 +117,8 @@ def generate_arch_b(out_dir, lang="vi"):
                   "[1] Instant Scenario Synthesizer (Biến sự cố nóng thành Bot Khách hàng trong 5 phút)\n"
                   "[2] Dynamic Anger/Trust Meter  -->  [3] Hard Regulatory Kill-Switch (Chốt chặn vi phạm TT67 / TT18)")
         b_sim = ("VNPT SmartVoice Realtime", "• TTS giọng khách đa vùng\n  miền & sắc thái bức xúc\n• STT thu lời tư vấn viên")
-        b_sec = ("HẠ TẦNG VNPT CLOUD (ISO 27001 / PCI DSS / ATTT Cấp độ 3)",
-                 "Đảm bảo chủ quyền dữ liệu nghiệp vụ Ngân hàng - Bảo hiểm  |  Tuân thủ Nghị định 13/2023/NĐ-CP")
+        b_sec = ("HẠ TẦNG VNPT CLOUD (DỰ KIẾN)",
+                 "Dữ liệu nghiệp vụ lưu trong nước  |  Nghị định 13/2023, Luật 91/2025, Nghị định 356/2025")
         b_out = ("ĐẦU RA QUẢN TRỊ RỦI RO & ĐÀO TẠO TUYẾN ĐẦU",
                  "• Chứng nhận Sẵn sàng Mở ca (Readiness Gate)  |  • Heatmap Rủi ro Vi phạm Pháp lý theo Chi nhánh  |  • Coaching 1:1")
     else:
@@ -131,8 +131,8 @@ def generate_arch_b(out_dir, lang="vi"):
                   "[1] Instant Scenario Synthesizer (Turns Today's Crisis into AI Persona in 5 Minutes)\n"
                   "[2] Dynamic Anger/Trust Meter  -->  [3] Hard Regulatory Kill-Switch (Zero-Tolerance Legal Guardrail)")
         b_sim = ("VNPT SmartVoice Realtime", "• Multi-accent Emotional\n  Customer TTS\n• Low-latency Agent STT")
-        b_sec = ("SOVEREIGN VNPT CLOUD INFRASTRUCTURE (ISO 27001 / PCI DSS)",
-                 "100% On-Shore BFSI Knowledge Protection  |  Strict Decree 13/2023/ND-CP Personal Data Masking")
+        b_sec = ("VNPT CLOUD INFRASTRUCTURE (PLANNED)",
+                 "On-shore BFSI data  |  Decree 13/2023, Law 91/2025, Decree 356/2025")
         b_out = ("RISK GOVERNANCE & FRONTLINE ENABLEMENT OUTPUTS",
                  "• Pre-Shift Readiness Gate  |  • Branch-Level Regulatory Risk Heatmap  |  • Automated Line-by-Line Coaching")
 
@@ -248,13 +248,13 @@ def generate_comp_chart(out_dir, option="A", lang="vi"):
     ax.set_yticklabels(cats, fontsize=8.5, fontweight="bold", color="#1E293B")
     ax.invert_yaxis()
     ax.set_xlim(0, 108)
-    ax.set_xlabel("Score /100", fontsize=8.5)
+    ax.set_xlabel("Score /100" if option == "A" else ("Điểm đội tự đánh giá /100" if lang == "vi" else "Team self-assessment /100"), fontsize=8.5)
     ax.set_title(title, fontsize=10.5, fontweight="bold", color="#0F172A", pad=10)
     ax.grid(axis="x", linestyle="--", alpha=0.4)
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=2, fontsize=8.2, frameon=True)
 
     for i, v in enumerate(ours):
-        ax.text(v + 1.2, y[i] + 1.5 * h, f"{v}%", va="center", fontsize=7.8, fontweight="bold", color=main_color)
+        ax.text(v + 1.2, y[i] + 1.5 * h, f"{v}%" if option == "A" else f"{v}", va="center", fontsize=7.8, fontweight="bold", color=main_color)
 
     path = os.path.join(out_dir, f"comp_{option}_{lang}.png")
     fig.savefig(path, bbox_inches="tight", facecolor="#FFFFFF")

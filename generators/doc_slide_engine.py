@@ -347,6 +347,8 @@ def _add_rect(slide, x, y, w, h, fill_hex, border_hex=None, rounded=False):
 
 def _set_pptx_para_formatted(p, text, size_pt=11.5, color_hex="#1E293B", base_bold=False, align=PP_ALIGN.LEFT):
     p.alignment = align
+    # drop code ticks and single-asterisk emphasis, which PowerPoint would show literally
+    text = re.sub(r"(?<![\w*])\*([^*\n]+?)\*(?![\w*])", r"\1", text.replace("`", ""))
     parts = re.split(r"(\*\*.*?\*\*)", text)
     for part in parts:
         if not part:
@@ -417,6 +419,9 @@ def _decorate_chrome(slide, s_data, idx, total, primary, accent, team_cfg, short
 
 
 def _draw_card(slide, x, y, w, h, header_title, bullets, header_bg="#0B3D91", card_bg="#FFFFFF", border_hex="#CBD5E1", font_pt=10.8):
+    if "\n" in header_title:  # header bar fits one line; the rest leads the card body
+        header_title, extra = header_title.split("\n", 1)
+        bullets = [f"**{extra}**"] + list(bullets)
     _add_rect(slide, x, y, w, h, card_bg, border_hex=border_hex, rounded=True)
     _add_rect(slide, x, y, w, 0.46, header_bg, rounded=False)
     _add_textbox(slide, x + 0.14, y + 0.08, w - 0.28, 0.34, [header_title], size_pt=11.5, color_hex="#FFFFFF", bold_first=True, space_after=0)
